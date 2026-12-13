@@ -1,6 +1,10 @@
 # Sequence CNN Explainer
 
-See how ChromBPNet and Basset process a DNA sequence, layer by layer. The app uses published model checkpoints to show the calculations and intermediate values behind their predictions.
+**How does a neural network turn a DNA sequence into a prediction of chromatin accessibility?** This interactive React and TypeScript app lets you follow the calculation layer by layer using published ChromBPNet and Basset checkpoints.
+
+Start with a **2,114-base DNA sequence** in ChromBPNet. Inspect the filters that respond to it, trace a signal through eight residual blocks, then see how the model predicts both the shape and the total strength of the signal.
+
+[Run locally](#local-use) · [Follow the model walkthrough](#model-walkthrough-details) · [See how the calculations are verified](#verification)
 
 ## Pages
 
@@ -11,10 +15,8 @@ See how ChromBPNet and Basset process a DNA sequence, layer by layer. The app us
 | Model audit (`/model-audit`) | Layer statistics, channel rankings, kernel diagnostics, and representation similarity |
 | Basset (`/basset`) | Convolution, pooling, flattening, and the 164-output accessibility readout |
 
-- **Run locally:** [Local use](#local-use).
 - **How it works:** [Technical documentation](docs/TECHNICAL-DOCUMENTATION.md).
 - **Supported claims and limitations:** [Claim ledger](docs/CLAIM-LEDGER.md).
-- **Tests:** [Verification](#verification) and [tests](tests/).
 - **Basset model conversion:** [Basset provenance and conventions](docs/basset-checkpoint-adapter.md).
 
 ## Current limitations
